@@ -1,0 +1,8 @@
+[project]
+name = "pii-scanner"
+version = "2025.12.01"
+dependencies = [
+  "presidio-analyzer",
+  "markitdown[all]",
+  "pip"
+]
